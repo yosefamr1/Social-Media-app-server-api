@@ -1,0 +1,98 @@
+{
+  "users": [
+    {
+      "id": "007c",
+      "username": "Youssef Amr",
+      "email": "test@gmail.com",
+      "password": "1234"
+    },
+    {
+      "id": "9927",
+      "username": "omar omar",
+      "email": "omarmagdy@gmail.com",
+      "password": "1234"
+    },
+    {
+      "id": "d350",
+      "username": "abdo samir",
+      "email": "abdosamir123@gmail",
+      "password": "abdosamir123"
+    },
+    {
+      "id": "bad4",
+      "username": "es am",
+      "email": "es@msn.com",
+      "password": "1234567890"
+    },
+    {
+      "id": "9986",
+      "username": "omar ahmed",
+      "email": "omar@gmail.com",
+      "password": "1234"
+    },
+    {
+      "id": "3424",
+      "username": "mohamed salem",
+      "email": "mohamedsalem@gmail.com",
+      "password": "1234"
+    },
+    {
+      "id": "defa",
+      "username": "marwan khaled",
+      "email": "marwankhaled@gmail.com",
+      "password": "1234"
+    },
+    {
+      "id": "fdf2",
+      "username": "moustafa selim",
+      "email": "moustafaselim@gmail.com",
+      "password": "1234"
+    },
+    {
+      "id": "0200",
+      "username": "amr ashraf",
+      "email": "amrashraf@gmail.com",
+      "password": "1234"
+    },
+    {
+      "id": "fd56",
+      "username": "amr ashraf",
+      "email": "amrashraf@gmail.com",
+      "password": "1234"
+    },
+    {
+      "id": "6cf0",
+      "username": "fawaz allaa",
+      "email": "fawaz@gmail.com",
+      "password": "1234"
+    }
+  ],
+  "posts": [
+    {
+      "id": "574a",
+      "content": "good day",
+      "author": "Youssef Amr",
+      "date": "5/25/2025, 9:48:05 PM",
+      "comments": [
+        {
+          "author": "Youssef Amr",
+          "content": "yes",
+          "date": "5/25/2025, 9:48:13 PM"
+        }
+      ]
+    },
+    {
+      "id": "5423",
+      "content": "testing my project",
+      "author": "Youssef Amr",
+      "date": "5/31/2025, 8:31:45 PM"
+    },
+    {
+      "id": "3833",
+      "content": "hi every one",
+      "author": "fawaz allaa",
+      "date": "6/1/2025, 5:57:25 PM"
+    }
+  ],
+  "comments": []
+}
